@@ -1,4 +1,4 @@
-# configure aws provider (use default credential chain: env vars in CI, AWS_PROFILE locally)
+# configure aws US-EAT-1  provider (use default credential chain: env vars in CI, AWS_PROFILE locally)
 provider "aws" {
   region = var.region
 }
